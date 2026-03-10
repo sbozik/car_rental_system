@@ -35,6 +35,6 @@ The goal of this project is to demonstrate:
 
 ## Document
 
-Full analysis available in:
+Full analysis available in (analysis document written in Czech):
 
 `autopujcovna.pdf`
